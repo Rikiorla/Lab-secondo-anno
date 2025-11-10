@@ -1,0 +1,46 @@
+Caso 1: 
+
+Nessun parametro variato
+
+Accordo:1.25975e-05
+
+Caso 2:
+
+Solo k variato (da 5.2 a 8)
+
+Accordo:-0.000163515
+
+Caso 3:
+
+Solo phi variato ( da 1.8 a 0.9 )
+
+Accordo:3.1917e-06
+
+Caso 4:
+Solo b variato ( da 0.2 a 1)
+
+Accordo:1.25975e-05
+
+Caso 5:
+
+k e phi variano (rispettivamente da 5.2 a 8 e da 1.8 a 0.9)
+
+Accordo:-4.14281e-05
+
+Caso 6:
+
+k e b variano ( da 5.2 a 8 e da 0.2 a 1)
+
+Accordo:-0.000163515
+
+Caso 7:
+
+phi e b variano ( da 1.8 a 0.9 e da 0.2 a 1)
+
+Accordo: 3.1917e-06
+
+Caso 8:
+
+k, phi e b variano ( da 5.2 a 8, da 1.8 a 0.9 e da 0.2 a 1)
+
+Accordo: -4.14281e-05
